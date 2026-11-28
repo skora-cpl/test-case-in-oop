@@ -2,8 +2,8 @@
 /**
  * Plugin Name:       test case in OOP
  * Description:       Example block scaffolded with Create Block tool.
- * Version:           0.1.0
- * Requires at least: 6.7
+ * Version:           0.1.1
+ * Requires at least: 7.1
  * Requires PHP:      7.4
  * Author:            The WordPress Contributors
  * License:           GPL-2.0-or-later

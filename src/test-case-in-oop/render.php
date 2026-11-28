@@ -14,14 +14,10 @@
 </p>
 
 <section>
-	reminder, if i refresh, the minute time should be no more than 1 minute away from
-clock on ubuntu
+	<p> reminder, if i refresh, the time should be within a minute or two from the time on your operating system.</p>
 	<?php
 	// Prints something like: Monday 8th of August 2005 03:12:46 PM
 	// echo date( 'l jS \of F Y h:i:s A' );
-
-	// WILL BE USED LATER ON
-	$list_id = isset( $attributes['listID'] ) ? $attributes['listID'] : '';
 
 	$my_new_list_object = new \Cpl\TestCaseInOop\MySpecialClass();
 	$my_new_list_object->display_time();

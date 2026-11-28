@@ -5,7 +5,7 @@ return array(
 		'$schema' => 'https://schemas.wp.org/trunk/block.json',
 		'apiVersion' => 3,
 		'name' => 'cpl/test-case-in-oop',
-		'version' => '0.1.0',
+		'version' => '0.1.1',
 		'title' => 'test case in OOP',
 		'category' => 'widgets',
 		'icon' => 'smiley',
