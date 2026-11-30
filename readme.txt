@@ -1,8 +1,8 @@
 === test case in OOP ===
 Contributors:      Will Skora
-Tags:              block
-Tested up to:      6.7
-Stable tag:        0.1.0
+Tags:              block, oop
+Tested up to:      7.2
+Stable tag:        0.1.1
 License:           GPL-2.0-or-later
 License URI:       https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -14,7 +14,7 @@ Again, i'm just scratching the surface here and it's literally just a sample; th
 
 I hope this is a bridge for PHP developers who know concepts of OOP and want to use create-block to create a WordPress block and a bridge for WordPress developers using create-block to learn some concepts of OOP. 
 
-The tutorial/steps below assumes some things like knowing what a Dynamic Block is WordPress https://developer.wordpress.org/block-editor/how-to-guides/block-tutorial/creating-dynamic-blocks/ ; and have composer and npm installed, and are familiar with many concepts about create-block. 
+The tutorial/steps below assumes some things including knowing what a Dynamic Block is https://developer.wordpress.org/block-editor/how-to-guides/block-tutorial/creating-dynamic-blocks/ ; are familiar with many concepts about create-block, and have composer and npm installed. 
 
 == Why did I do this?  ==
 
@@ -33,12 +33,11 @@ cpl
 
 2. In the root of the folder that was created; 
 create a folder named includes (you can use a different name but be sure it matches what you put in 3C of this readme) 
-this is where your classes will be loaded from)
+this is where your classes will be loaded from
 
-3. add composer support to the plugin: 
+3. add composer support to the plugin by 
 3a. go inside the root directory of the plugin: 
-3b. run 
-composer init 
+3b. run composer init 
 
 you'll be at the composer config generator 
 
@@ -73,7 +72,7 @@ create the class inside the PHP file
 
 your class name MUST match (case sensitivity too) the file name (sans the php extension) (this is a PSR-4 standard)
 
-if you name the class DogBreed ; the file inside includes folder should DogBreed.php 
+if you name the class DogBreed ; the file inside includes folder should be DogBreed.php 
 
 In our example, we named the class MySpecialClass
 
@@ -86,10 +85,26 @@ If you create another file and class; you will need to run this command again.
 
 6. run `npm run start` and begin working with your block. 
 
+== More Notes == 
+
+As a reminder, if you want to run this on your own local computer and experiment with it, you will need to: 
+
+1. clone the repository 
+
+2. inside the - run `npm install` 
+
+3. run composer install 
+
+4. Then, run npm start 
+
+more info at https://developer.wordpress.org/block-editor/getting-started/quick-start-guide/#basic-usage
 
 == Screenshots ==
 
 == Changelog ==
+
+= 0.1.1 =
+* Clarify readme, code. 
 
 = 0.1.0 =
 * Release

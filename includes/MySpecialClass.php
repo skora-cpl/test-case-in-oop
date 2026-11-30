@@ -5,26 +5,27 @@ namespace Cpl\TestCaseInOop;
 final class MySpecialClass {
 
 
-	protected function get_aspen_url(): string {
-		return defined( 'ASPEN_API_CATALOG_URL' ) ? constant( 'ASPEN_API_CATALOG_URL' ) : '';
+    /**
+	 * This function is not used at all for this example. 
+	 * I just included a protected function in case it's helpful as a reference for you. 
+	 * Don't let this confuse you. 
+	 * 
+	 * in this example function, maybe you need to get an API key for example
+	 * 
+	 * SPECIAL_URL could be defined elsewhere, maybe wp-config.php or somewhere else.
+	 *
+	 * @return string a url that's the value of the constant SPECIAL_URL
+	 */
+	protected function get_special_url(): string {
+		return defined( 'SPECIAL_URL' ) ? constant( 'SPECIAL_URL' ) : '';
 	}
 
-	protected function get_aspen_special_token(): string {
-		return defined( 'ASPEN_API_AUTHORIZATION_TOKEN' ) ? constant( 'ASPEN_API_AUTHORIZATION_TOKEN' ) : '';
-	}
-
-	// public function fetch_prep() {
-
-	// }
 
 	// returns an array, teh_request
 	public function display_time() {
-		echo 'successfully fetched list';
 
 		$the_stored_time = date( 'l jS \of F Y h:i:s A' );
 
 		echo $the_stored_time;
-
-		// set_transient( 'transient-stored-time', $the_stored_time, 140 );
 	}
 }
